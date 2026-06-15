@@ -1,0 +1,49 @@
+{
+  "name": "PendingApproval",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User being promoted"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "User name"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "User email"
+    },
+    "from_role": {
+      "type": "string",
+      "description": "Current role"
+    },
+    "to_role": {
+      "type": "string",
+      "enum": ["ta", "professor"],
+      "description": "Target role"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "Course for the role assignment"
+    },
+    "course_name": {
+      "type": "string",
+      "description": "Course name"
+    },
+    "requested_by": {
+      "type": "string",
+      "description": "User ID who requested"
+    },
+    "requested_by_name": {
+      "type": "string",
+      "description": "Name of requester"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "approved", "rejected"],
+      "default": "pending"
+    }
+  },
+  "required": ["user_id", "to_role"]
+}

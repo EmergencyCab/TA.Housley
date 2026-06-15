@@ -1,0 +1,38 @@
+{
+  "name": "Assignment",
+  "type": "object",
+  "properties": {
+    "course_id": {
+      "type": "string",
+      "description": "Course this assignment belongs to"
+    },
+    "week": {
+      "type": "number",
+      "description": "Week number"
+    },
+    "title": {
+      "type": "string",
+      "description": "Assignment title/topic"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["blog", "paperwork"],
+      "description": "Submission type"
+    },
+    "description": {
+      "type": "string",
+      "description": "Assignment instructions"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Due date"
+    },
+    "min_comments": {
+      "type": "number",
+      "default": 2,
+      "description": "Minimum comments required"
+    }
+  },
+  "required": ["course_id", "week", "title", "type"]
+}

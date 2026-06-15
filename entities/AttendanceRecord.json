@@ -1,0 +1,36 @@
+{
+  "name": "AttendanceRecord",
+  "type": "object",
+  "properties": {
+    "course_id": {
+      "type": "string",
+      "description": "Course ID"
+    },
+    "student_id": {
+      "type": "string",
+      "description": "Student user ID"
+    },
+    "student_name": {
+      "type": "string",
+      "description": "Student name"
+    },
+    "week": {
+      "type": "number",
+      "description": "Week/session number"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["present", "absent_excused", "absent_unexcused", "late"],
+      "description": "Attendance status"
+    },
+    "reason": {
+      "type": "string",
+      "description": "Reason for absence (if excused)"
+    },
+    "recorded_by": {
+      "type": "string",
+      "description": "User ID of person recording"
+    }
+  },
+  "required": ["course_id", "student_id", "week", "status"]
+}

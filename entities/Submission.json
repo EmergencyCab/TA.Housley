@@ -1,0 +1,60 @@
+{
+  "name": "Submission",
+  "type": "object",
+  "properties": {
+    "assignment_id": {
+      "type": "string",
+      "description": "Assignment ID"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "Course ID"
+    },
+    "student_id": {
+      "type": "string",
+      "description": "Student user ID"
+    },
+    "student_name": {
+      "type": "string",
+      "description": "Student name"
+    },
+    "week": {
+      "type": "number",
+      "description": "Week number"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["blog", "paperwork"],
+      "description": "Submission type"
+    },
+    "title": {
+      "type": "string",
+      "description": "Submission title"
+    },
+    "content": {
+      "type": "string",
+      "description": "HTML content of the submission"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "submitted", "revision_requested"],
+      "default": "draft"
+    },
+    "comment_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of comments received"
+    },
+    "comments_met": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether comment requirement is met"
+    },
+    "version": {
+      "type": "number",
+      "default": 1,
+      "description": "Version number"
+    }
+  },
+  "required": ["assignment_id", "course_id", "student_id", "type"]
+}

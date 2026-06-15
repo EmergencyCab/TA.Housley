@@ -1,0 +1,52 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Course name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Course description"
+    },
+    "professor_id": {
+      "type": "string",
+      "description": "User ID of assigned professor"
+    },
+    "professor_name": {
+      "type": "string",
+      "description": "Professor name"
+    },
+    "ta_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "User IDs of assigned TAs"
+    },
+    "ta_names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "TA names"
+    },
+    "total_weeks": {
+      "type": "number",
+      "default": 15,
+      "description": "Total weeks in course"
+    },
+    "current_week": {
+      "type": "number",
+      "default": 1,
+      "description": "Current active week"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "archived"],
+      "default": "active"
+    }
+  },
+  "required": ["name"]
+}

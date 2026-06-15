@@ -1,0 +1,27 @@
+{
+  "name": "Comment",
+  "type": "object",
+  "properties": {
+    "submission_id": {
+      "type": "string",
+      "description": "Submission this comment is on"
+    },
+    "author_id": {
+      "type": "string",
+      "description": "User ID of commenter"
+    },
+    "author_name": {
+      "type": "string",
+      "description": "Commenter name"
+    },
+    "author_role": {
+      "type": "string",
+      "description": "Commenter role"
+    },
+    "content": {
+      "type": "string",
+      "description": "Comment text"
+    }
+  },
+  "required": ["submission_id", "content"]
+}

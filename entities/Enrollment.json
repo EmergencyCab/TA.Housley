@@ -1,0 +1,28 @@
+{
+  "name": "Enrollment",
+  "type": "object",
+  "properties": {
+    "course_id": {
+      "type": "string",
+      "description": "Course ID"
+    },
+    "student_id": {
+      "type": "string",
+      "description": "Student user ID"
+    },
+    "student_name": {
+      "type": "string",
+      "description": "Student name"
+    },
+    "student_email": {
+      "type": "string",
+      "description": "Student email"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "dropped", "completed"],
+      "default": "active"
+    }
+  },
+  "required": ["course_id", "student_id"]
+}
